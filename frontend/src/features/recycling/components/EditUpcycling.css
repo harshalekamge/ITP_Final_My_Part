@@ -1,0 +1,44 @@
+.scope-recycling .edit-upcycling-form {
+max-width: 960px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px 0 #30475e, 0 4px 8px 0 #30475e;}
+
+.scope-recycling .update-title {
+text-align: center;
+    text-decoration: underline;}
+
+.scope-recycling label {
+font-weight: bold;
+    text-align: left;}
+
+.scope-recycling input[type="text"] {
+width: 99%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;}
+
+.scope-recycling textarea {
+width: 99%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;}
+
+.scope-recycling .update-button {
+align-items: center;
+    padding: 10px;
+    background-color: #df9220;
+    color: solid black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    transition: 0.3s;
+    font-weight: bold;}
+
+.scope-recycling .update-button:hover {
+background-color: #b86e00;}

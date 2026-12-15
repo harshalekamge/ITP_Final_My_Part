@@ -1,0 +1,250 @@
+.scope-recycling {
+font-family: Arial, sans-serif;
+  background-color: #abd1c6;
+  margin: 0;
+  padding: 0;}
+
+.scope-recycling .container {
+margin-top: 25px;
+  padding-left: 120px;
+  padding-right: 120px;
+  background-color: #abd1c6;
+  min-height: 100vh;}
+
+.scope-recycling .header {
+display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 10px;
+  border-bottom: 2px solid #ddd;}
+
+.scope-recycling .title {
+font-size: 24px;
+  font-weight: bold;}
+
+.scope-recycling .search-box {
+display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 20px auto;
+  max-width: 400px;}
+
+.scope-recycling .search-input {
+width: 100%;
+  max-width: 300px;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+  transition: 0.3s;}
+
+.scope-recycling .search-input:focus {
+border-color: #007b5e;}
+
+.scope-recycling .search-btn, .scope-recycling .map-button {
+padding: 10px 15px;
+  font-size: 16px;
+  background-color: #0f3433;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;}
+
+.scope-recycling .search-btn:hover {
+background-color: #004643;}
+
+.scope-recycling .recycling-section {
+background-color: #004643;
+  padding: 20px;
+  margin-bottom: 20px;}
+
+.scope-recycling .upcycling-section {
+background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 30px;}
+
+.scope-recycling .upcycling-description {
+text-align: center;}
+
+.scope-recycling .grid-container-recycling {
+display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;}
+
+.scope-recycling .grid-container {
+display: grid;
+  grid-template-columns: repeat(2, minmax(100px, 1fr));
+  gap: 10px;
+  padding: 20px;}
+
+.scope-recycling .card {
+background-color: #0f3433;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);}
+
+.scope-recycling .project {
+background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+  line-height: 1.5;}
+
+.scope-recycling .report {
+background-color: white;
+padding: 20px;
+border-radius: 10px;
+margin-bottom: 20px;
+text-align: center;
+line-height: 1.5;}
+
+.scope-recycling .hidden-for-pdf {
+position: absolute;
+  left: -9999px;
+  top: 0;
+  width: 800px;
+  background: #fff;
+  color: #000;
+  padding: 20px;
+  z-index: -1;
+  font-family: Arial, sans-serif;}
+
+.scope-recycling .justified-text {
+text-align: justify;}
+
+.scope-recycling .project-summary-image {
+max-width: 150px;
+  max-height: 120px;
+  display: block;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;}
+
+.scope-recycling .project-image {
+width: 100%;
+  height: auto;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  border-radius: 8px;}
+
+.scope-recycling .decription, .scope-recycling .material, .scope-recycling .instructions {
+color: #abd1c6;}
+
+.scope-recycling .card h3, .scope-recycling .card h4 {
+margin-top: 10px;
+  font-size: 1.2em;
+  color: #fffffe;}
+
+.scope-recycling .section-title {
+text-align: center;
+  color: #001e1d;}
+
+.scope-recycling .project-button {
+padding: 10px 15px;
+  font-size: 16px;
+  background-color: #001e1d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;}
+
+.scope-recycling .project-button:hover {
+background-color: #004643;}
+
+.scope-recycling .recycling-table {
+width: 100%;
+  border-collapse: collapse;}
+
+.scope-recycling .recycling-table th, .scope-recycling .recycling-table td {
+padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;}
+
+.scope-recycling .recycling-table th {
+background-color: #abd1c6;}
+
+.scope-recycling .recycling-table tr:nth-child(even) {
+background-color: #abd1c6;}
+
+.scope-recycling .recycling-table tr {
+background-color: #fffffe;}
+
+.scope-recycling .delete-confirmation {
+max-width: 500px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-align: center;}
+
+.scope-recycling .button-group {
+margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;}
+
+.scope-recycling .delete-btn {
+background-color: #dc3545;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;}
+
+.scope-recycling .cancel-btn {
+background-color: #6c757d;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;}
+
+.scope-recycling .card-actions {
+margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;}
+
+.scope-recycling .delete-button {
+background-color: #abd1c6;
+  color: black;
+  border: none;}
+
+.scope-recycling .edit-button {
+background-color: #f9bc60;
+  color: black;
+  border: none;}
+
+.scope-recycling .button-container {
+display: flex;
+  justify-content: center;
+  gap: 8px;}
+
+.scope-recycling .edit-button, .scope-recycling .delete-button {
+width: 90px;
+  padding: 5px 10px;
+  font-size: 16px;
+  text-align: center;
+  border-radius: 4px;}
+
+.scope-recycling .image-carousel {
+margin-bottom: 15px;}
+
+.scope-recycling .contribute-carousel-image {
+width: 100%;
+  max-height: 500px;
+  border-radius: 10px;
+  margin: 0 auto;}
+
+@media (max-width: 768px) {
+.scope-recycling .card {
+max-width: 90%;
+    padding: 10px;}
+
+}

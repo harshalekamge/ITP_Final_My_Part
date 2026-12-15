@@ -1,0 +1,99 @@
+.scope-itp {
+font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;}
+
+.scope-itp .container {
+max-width: 800px; 
+    width: 100%; 
+    margin: 0 auto;
+    padding: 40px; 
+    background-color: #fffdfd;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    text-align: center;}
+
+.scope-itp h2 {
+color: #333;
+    margin-bottom: 20px;}
+
+.scope-itp .form-group {
+display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    align-items: flex-start;}
+
+.scope-itp .form-group label {
+font-weight: bold;
+    width: 150px;}
+
+.scope-itp .form-group input, .scope-itp .form-group textarea {
+flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;}
+
+.scope-itp .form-group textarea {
+height: 100px;
+    resize: vertical;}
+
+.scope-itp .button-group {
+display: flex;
+    gap: 10px;
+    justify-content: center; 
+    margin-top: 20px;}
+
+.scope-itp button[type="submit"] {
+padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;}
+
+.scope-itp button[type="submit"]:hover {
+background-color: #0056b3;}
+
+.scope-itp .cancel-button {
+padding: 10px 20px;
+    background-color: #6cb2eb;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;}
+
+.scope-itp .cancel-button:hover {
+background-color: #5aa5d1;}
+
+.scope-itp .error-message {
+color: red;
+    margin-top: 10px;}
+
+.scope-itp .header {
+background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 10px 20px;}
+
+.scope-itp .nav-links {
+list-style-type: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;}
+
+.scope-itp .nav-links li a {
+text-decoration: none;
+    color: #333;
+    font-weight: bold;}
+
+.scope-itp .nav-links li a:hover {
+color: #007bff;}
+
+.scope-itp .content {
+min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;}

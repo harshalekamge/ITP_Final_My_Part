@@ -1,0 +1,5 @@
+.legal-page { max-width: 800px; margin: 40px auto; padding: 0 20px; color: #001e1d; line-height: 1.6; }
+.legal-page h1 { color: #004643; }
+.legal-page h2 { color: #004643; font-size: 1.15rem; margin-top: 24px; }
+.not-found { text-align: center; padding: 80px 20px; }
+.not-found a { color: #004643; font-weight: 600; }

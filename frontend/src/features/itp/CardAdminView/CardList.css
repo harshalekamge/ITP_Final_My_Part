@@ -1,0 +1,84 @@
+.scope-itp {
+margin: 0;
+    padding: 0;
+    box-sizing: border-box;}
+
+.scope-itp {
+font-family: Arial, sans-serif;
+    background-color: #f4f4f9;}
+
+.scope-itp .knowledge-hub {
+width: 100%;
+    margin: 0 auto;
+    padding: 20px;}
+
+.scope-itp .header {
+text-align: center;
+    margin-bottom: 40px;}
+
+.scope-itp .header h1 {
+font-size: 2em;
+    color: #333;}
+
+.scope-itp .sections {
+display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;}
+
+.scope-itp .section {
+border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #7cbf77;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;}
+
+.scope-itp .section:hover {
+transform: scale(1.05);}
+
+.scope-itp .section-image {
+width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;}
+
+.scope-itp .section h2 {
+font-size: 1.5em;
+    margin-bottom: 15px;}
+
+.scope-itp .section p {
+font-size: 1em;
+    color: #555;
+    line-height: 1.6;}
+
+.scope-itp .learn-more {
+display: inline-block;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;}
+
+.scope-itp .App {
+min-height: 100vh;
+    display: flex;
+    flex-direction: column;}
+
+.scope-itp .content {
+flex-grow: 1;}
+
+.scope-itp footer {
+bottom: 0;
+    width: 100%;}
+
+@media (max-width: 768px) {
+.scope-itp .sections {
+grid-template-columns: 1fr 1fr;}
+
+}
+
+@media (max-width: 480px) {
+.scope-itp .sections {
+grid-template-columns: 1fr;}
+
+}

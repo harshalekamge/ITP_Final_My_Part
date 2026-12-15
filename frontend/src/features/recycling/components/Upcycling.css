@@ -1,0 +1,48 @@
+.scope-recycling .form-container {
+max-width: 960px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px 0 #30475e, 0 4px 8px 0 #30475e;
+  background-color: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);}
+
+.scope-recycling h1 {
+text-align: center;}
+
+.scope-recycling .upcycling-submit-topic {
+text-align: center;
+  text-decoration: underline;}
+
+.scope-recycling label {
+font-weight: bold;
+  text-align: left;}
+
+.scope-recycling input[type="text"] {
+width: 99%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;}
+
+.scope-recycling textarea {
+width: 99%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;}
+
+.scope-recycling .submit-button {
+align-content: center;
+  padding: 10px;
+  background-color: #007b5e;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  width: 100%;
+  transition: 0.3s;}
+
+.scope-recycling .submit-button:hover {
+background-color: #005a46;}

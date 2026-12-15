@@ -1,0 +1,125 @@
+.scope-itp .user-view-container {
+padding: 20px;
+  background-color: #E9F5DB;}
+
+.scope-itp .hero-section {
+background-color: #728A6E;
+  padding: 40px 0;
+  text-align: center;}
+
+.scope-itp .hero-title {
+font-size: 2.5rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 10px;}
+
+.scope-itp .hero-subtitle {
+font-size: 1.2rem;
+  color: #e9f0ea;
+  margin-bottom: 20px;}
+
+.scope-itp .hero-image {
+max-width: 100%;
+  height: auto;
+  margin-top: 20px;}
+
+.scope-itp .card-grid {
+margin-top: 40px;}
+
+.scope-itp .section-title {
+font-size: 1.8rem;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+  margin-bottom: 50px;}
+
+.scope-itp .grid-container {
+display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;}
+
+.scope-itp .footer {
+background-color: #333;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;}
+
+.scope-itp .footer-content {
+max-width: 1200px;
+  margin: 0 auto;}
+
+.scope-itp .footer p {
+margin-bottom: 10px;}
+
+.scope-itp .footer nav ul {
+list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;}
+
+.scope-itp .footer nav ul li {
+margin: 0 10px;}
+
+.scope-itp .footer nav ul li a {
+color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;}
+
+.scope-itp .footer nav ul li a:hover {
+color: #e8f5e9;}
+
+.scope-itp .actions {
+text-align: right;
+  margin: 20px;}
+
+.scope-itp .btn {
+padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+  margin-left: 10px;}
+
+.scope-itp .btn-add {
+background-color: #28a745;}
+
+.scope-itp .btn-edit {
+background-color: #ffc107;
+  color: black;}
+
+.scope-itp .btn-delete {
+background-color: #dc3545;}
+
+.scope-itp .btn-view {
+background-color: #007bff;}
+
+.scope-itp .card-actions {
+display: flex;
+  justify-content: space-between;
+  padding: 10px;}
+
+.scope-itp .card-actions {
+display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border-top: 1px solid #e0e0e0;}
+
+.scope-itp .action-link {
+text-decoration: none;
+  color: #ADD8E6;
+  transition: color 0.3s ease;
+  margin-right: 10px;}
+
+.scope-itp .action-link:hover {
+text-decoration: underline;}
+
+.scope-itp .action-edit {
+color: #9b59b6;}
+
+.scope-itp .action-delete {
+color: #e74c3c;}
+
+.scope-itp .action-learn-more {
+color: #007bff;}

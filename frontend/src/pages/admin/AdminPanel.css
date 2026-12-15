@@ -1,0 +1,20 @@
+.admin-panel { max-width: 1100px; margin: 30px auto; padding: 0 20px; color: #001e1d; }
+.admin-panel h1 { color: #004643; margin-bottom: 4px; }
+.admin-sub { color: #555; margin-top: 0; }
+.admin-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 20px 0; }
+.admin-tabs button { padding: 8px 16px; border: 1px solid #004643; background: #fff; color: #004643; border-radius: 20px; cursor: pointer; }
+.admin-tabs button.active { background: #004643; color: #fff; }
+.admin-notice { background: #e8f5e9; padding: 8px 12px; border-radius: 6px; }
+.admin-stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
+.admin-stat { background: #abd1c6; border-radius: 10px; padding: 14px; font-size: 0.9rem; }
+.admin-stat span { display: block; font-size: 1.8rem; font-weight: 700; color: #004643; }
+.admin-links { display: flex; flex-wrap: wrap; gap: 10px; }
+.admin-links a { background: #f9bc60; color: #001e1d; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-weight: 600; }
+.admin-table { width: 100%; border-collapse: collapse; background: #fff; }
+.admin-table th, .admin-table td { border-bottom: 1px solid #ddd; padding: 8px; text-align: left; }
+.admin-list { display: flex; flex-direction: column; gap: 12px; }
+.admin-card { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 12px 16px; }
+.admin-card.done { opacity: 0.6; }
+.admin-meta { color: #666; font-size: 0.85rem; margin: 4px 0; }
+.admin-card button, .admin-actions button { padding: 6px 12px; border: none; border-radius: 6px; background: #004643; color: #fff; cursor: pointer; margin-right: 8px; }
+.admin-actions button.danger { background: #c62828; }

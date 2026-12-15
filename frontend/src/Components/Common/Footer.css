@@ -1,0 +1,119 @@
+/*MADE CSS EDITS*/
+/* frontend/Components/Common/Footer.css */
+
+.app-footer {
+  background-color: #151515; /* Dark background color */
+  color: #abd1c6; /* Light text color */
+  padding: 40px 20px; /* Padding top/bottom and sides */
+  font-family: "Inter", sans-serif; /* Ensure font consistency */
+  margin-top: auto; /* Push footer to the bottom if content is short */
+  /* If using a flex column layout for the main app container, margin-top: auto works well */
+}
+
+.footer-content {
+  display: flex; /* Use flexbox for layout */
+  flex-direction: column; /* Stack sections vertically by default */
+  gap: 30px; /* Space between sections */
+  max-width: 1200px; /* Limit content width */
+  margin: 0 auto; /* Center the content */
+}
+
+/* Media query for larger screens (e.g., tablets and desktops) */
+@media (min-width: 768px) {
+  .footer-content {
+    flex-direction: row; /* Arrange sections horizontally on larger screens */
+    justify-content: space-between; /* Distribute space between sections */
+    flex-wrap: wrap; /* Allow wrapping if needed */
+  }
+}
+
+.footer-section {
+  flex: 1; /* Allow sections to grow */
+  min-width: 150px; /* Minimum width for sections before wrapping */
+}
+
+.footer-section h3,
+.footer-section h4 {
+  color: #fffffe; /* Accent color for headings */
+  margin-bottom: 15px;
+  font-weight: 600; /* Semibold */
+  font-size: 1.1rem;
+}
+
+.footer-section p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.footer-section ul {
+  list-style: none; /* Remove default list bullets */
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px; /* Space between list items */
+}
+
+.footer-section ul li a {
+  color: #abd1c6; /* Light text color for links */
+  text-decoration: none; /* Remove underline */
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+  color: #f9bc60; /* Accent color on hover */
+  text-decoration: underline; /* Add underline on hover */
+}
+
+/* Optional: Styling for social media icons */
+/* .social-icons a {
+    color: #ecf0f1;
+    font-size: 1.5rem;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+.social-icons a:hover {
+    color: #3498db;
+} */
+
+/* Ensure the main App container allows the footer to be pushed down */
+/* Add this to your App.css or main layout CSS */
+/* html, body, #root, .App-container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.App-container main { // Assuming Outlet is inside a main or similar tag
+    flex-grow: 1; // Allow main content to take up available space
+} */
+
+/* Newsletter band (merged from the team's v4-0 footer) */
+.footer-newsletter {
+  max-width: 1200px;
+  margin: 0 auto 30px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #2c2c2c;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px 30px;
+  align-items: center;
+  justify-content: space-between;
+}
+.footer-newsletter h3 { color: #fffffe; margin: 0 0 6px; }
+.footer-newsletter p { margin: 0; font-size: 0.9rem; }
+.footer-newsletter-form { display: flex; gap: 8px; flex-wrap: wrap; }
+.footer-newsletter-form input {
+  padding: 10px 12px; border-radius: 6px; border: 1px solid #3a3a3a;
+  background: #222; color: #fffffe; min-width: 240px;
+}
+.footer-newsletter-form button {
+  padding: 10px 18px; border: none; border-radius: 6px;
+  background: #f9bc60; color: #001e1d; font-weight: 600; cursor: pointer;
+}
+.footer-status { width: 100%; font-size: 0.85rem; }
+.footer-status.ok { color: #7ddc9a; }
+.footer-status.error { color: #ff8a80; }
+.contact-info a { color: #abd1c6; text-decoration: none; }

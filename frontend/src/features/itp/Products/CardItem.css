@@ -1,0 +1,28 @@
+.scope-itp .card-item {
+background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease-in-out;
+  margin: 10px;}
+
+.scope-itp .card-item:hover {
+transform: scale(1.05);}
+
+.scope-itp .card-image {
+width: 100%;
+  height: 150px;
+  object-fit: cover;}
+
+.scope-itp .card-content {
+padding: 16px;}
+
+.scope-itp .card-title {
+font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;}
+
+.scope-itp .card-description {
+font-size: 0.9rem;
+  color: #666;}

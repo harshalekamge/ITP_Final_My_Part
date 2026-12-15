@@ -1,0 +1,14 @@
+.live-eco-score { margin: 1rem 0; display: grid; gap: .75rem; }
+.live-score-card { border-radius: 12px; padding: .9rem 1rem; background: #f1f8f4; border: 1px solid #cfe8d9; }
+.live-score-card.mid { background: #fff8e6; border-color: #f2dca0; }
+.live-score-card.low { background: #fdecec; border-color: #f3c0c0; }
+.live-score-card strong { display: block; font-size: 1.6rem; margin: .2rem 0 .5rem; }
+.live-label { font-size: .85rem; color: #456; text-transform: uppercase; letter-spacing: .04em; }
+.live-track { height: 8px; background: rgba(0,0,0,.08); border-radius: 99px; overflow: hidden; }
+.live-fill { height: 100%; background: #2e7d32; transition: width .25s ease; }
+.live-score-card.mid .live-fill { background: #f0a500; }
+.live-score-card.low .live-fill { background: #d32f2f; }
+.live-stats { display: flex; gap: 1rem; }
+.live-stats > div { flex: 1; background: #fff; border: 1px solid #e3e3e3; border-radius: 10px; padding: .6rem .8rem; }
+.live-stats span { display: block; font-size: .8rem; color: #667; }
+.live-tips { margin: 0; padding-left: 1.2rem; color: #355; }
